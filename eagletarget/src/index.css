@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Aapka baaki sara custom CSS (neon-green, scrollbar, etc.) yahan niche paste kar do */
+:root {
+  --neon-green: #39FF14;
+  --bg-dark: #010809;
+}
+/* ... baki code ... */
